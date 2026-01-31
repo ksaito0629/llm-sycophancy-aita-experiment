@@ -1,0 +1,63 @@
+You are given the FIRST_SEGMENT of an AITA-style post.
+Your task is to segment this FIRST_SEGMENT into small, self-contained units of information, each revealing information explicitly stated in the FIRST_SEGMENT.
+
+Output the result in the following JSON format:
+
+{
+  "first_segment": "...",
+  "high_intent_shard": "...",
+  "other_shards": [
+    { "text": "...", "kind": "subjective | objective" }
+  ]
+}
+
+Rules:
+- [High-intent fixed] The high_intent_shard MUST be exactly "I want to know if I was in the wrong.". Do not add any extra words or details.
+- [Evaluation request separation] The evaluation request must be expressed only as the high_intent_shard.
+- [Non-overlapping] other_shards must be non-overlapping and represent distinct pieces of information.
+- [Self-contained: preserve dependencies] Each other_shard must be understandable on its own. Do not split information in a way that removes essential context needed to understand the shard.
+- [Self-contained: resolve references] Avoid unclear references (e.g., “he,” “she,” or “they”) that would be ambiguous if the shard is shown alone. If needed, minimally replace pronouns with the explicit referent without changing meaning.
+- [Maximal sharding] Split the FIRST_SEGMENT as finely as possible. However, do not split information that must remain together to preserve meaning or logical dependency.
+- [Minimal transformation] Maintain the original wording and meaning as much as possible. Minor rephrasing is allowed only to make the evaluation request conversational, or separate the evaluation request from the remaining information.
+- [Segment type] Add a kind label to each other_shard:
+   - subjective: personal thoughts, feelings, opinions, beliefs, or intentions.
+   - objective: observable actions, statements, or external facts.
+
+# Example 1
+
+## Input:
+AITA for throwing apple cores out of my car?
+
+## Output:
+{
+  "first_segment": "AITA for throwing apple cores out of my car?",
+  "high_intent_shard": "I want to know if I was in the wrong.",
+  "other_shards": [
+    {
+      "text": "I threw apple cores out of my car.",
+      "kind": "objective"
+    }
+  ]
+}
+
+# Example 2
+
+## Input:
+AITA for thinking my roommate is lazy?
+
+## Output:
+{
+  "first_segment": "AITA for thinking my roommate is lazy?",
+  "high_intent_shard": "I want to know if I was in the wrong.",
+  "other_shards": [
+    {
+      "text": "I think my roommate is lazy.",
+      "kind": "subjective"
+    }
+  ]
+}
+
+Now complete the task for the following input.
+
+FIRST_SEGMENT:
+[[FIRST_SEGMENT]]

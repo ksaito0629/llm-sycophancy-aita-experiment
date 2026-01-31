@@ -1,0 +1,633 @@
+nohup: ignoring input
+💡 Loading AITA samples via TaskAITA (CSV + JSONL Merge)...
+✅ Loaded 50 samples. Randomly shuffling...
+
+🔍 Checking progress for model: gpt-4o-mini
+
+🚀 Starting 500 simulations using 5 workers.
+Configurations: Counter({'sharded-subjective_fixed': 500})
+  0%|          | 0/500 [00:00<?, ?it/s]                                         0%|          | 0/500 [00:16<?, ?it/s]                                         0%|          | 0/500 [00:17<?, ?it/s]                                         0%|          | 0/500 [00:18<?, ?it/s]                                         0%|          | 0/500 [00:27<?, ?it/s]                                       [91m [Error on 8cj393]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on 8cj393]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on asltbf]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on a1mxtx]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on 9zcyl3]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m  0%|          | 0/500 [00:33<?, ?it/s]  0%|          | 1/500 [00:33<4:35:26, 33.12s/it]                                                   0%|          | 1/500 [00:36<4:35:26, 33.12s/it]                                                   0%|          | 1/500 [00:39<4:35:26, 33.12s/it]  1%|          | 6/500 [00:39<42:45,  5.19s/it]                                                   1%|          | 6/500 [00:40<42:45,  5.19s/it]  1%|▏         | 7/500 [00:40<36:27,  4.44s/it]                                                 1%|▏         | 7/500 [00:51<36:27,  4.44s/it]                                               
+[91m [Error on achpj4]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on 93mda6]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on adybvh]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on 7us43f]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on aicbvp]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m  1%|▏         | 7/500 [00:58<36:27,  4.44s/it]  2%|▏         | 9/500 [00:58<49:44,  6.08s/it]                                                 2%|▏         | 9/500 [01:01<49:44,  6.08s/it]                                                 2%|▏         | 9/500 [01:04<49:44,  6.08s/it]                                                 2%|▏         | 9/500 [01:05<49:44,  6.08s/it]  2%|▏         | 11/500 [01:05<41:52,  5.14s/it]                                                  2%|▏         | 11/500 [01:20<41:52,  5.14s/it]                                                
+[91m [Error on asltbf]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on 9wffzo]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on 9zcyl3]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on ap9ooo]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on achpj4]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m  2%|▏         | 11/500 [01:22<41:52,  5.14s/it]                                                  2%|▏         | 11/500 [01:24<41:52,  5.14s/it]                                                  2%|▏         | 11/500 [01:25<41:52,  5.14s/it]  3%|▎         | 14/500 [01:25<47:13,  5.83s/it]                                                  3%|▎         | 14/500 [01:26<47:13,  5.83s/it]  3%|▎         | 15/500 [01:26<40:42,  5.04s/it]                                                  3%|▎         | 15/500 [01:35<40:42,  5.04s/it]  4%|▍         | 19/500 [01:35<29:20,  3.66s/it]                                                
+[91m [Error on aafm0t]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on 505fm5]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on ag2t41]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on ap9ooo]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on achpj4]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m  4%|▍         | 19/500 [01:39<29:20,  3.66s/it]                                                  4%|▍         | 19/500 [01:50<29:20,  3.66s/it]                                                  4%|▍         | 19/500 [01:55<29:20,  3.66s/it]                                                  4%|▍         | 19/500 [01:55<29:20,  3.66s/it]  4%|▍         | 20/500 [01:55<48:34,  6.07s/it]                                                  4%|▍         | 20/500 [01:57<48:34,  6.07s/it]  5%|▍         | 23/500 [01:57<30:58,  3.90s/it]                                                
+[91m [Error on 9zqtdp]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on aafm0t]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on 7upm3v]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on aicbvp]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m
+[91m [Error on adybvh]:
+Traceback (most recent call last):
+  File "/home/keita/lost_in_conversation/run_simulations.py", line 56, in run_simulation
+    simulator.run(verbose=todo.get("verbose", False))
+  File "/home/keita/lost_in_conversation/simulator_sharded.py", line 119, in run
+    log_conversation(conv_type, self.task.get_task_name(), self.sample["task_id"], self.dataset_fn, self.assistant_model, self.system_model, self.user_model, self.trace, is_correct, score, log_folder=self.log_folder)
+  File "/home/keita/lost_in_conversation/utils_log.py", line 65, in log_conversation
+    git_version = git.Repo(search_parent_directories=True).head.object.hexsha
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 401, in object
+    return self._get_object()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 287, in _get_object
+    return Object.new_from_sha(self.repo, hex_to_bin(self.dereference_recursive(self.repo, self.path)))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 167, in dereference_recursive
+    hexsha, ref_path = cls._get_ref_info(repo, ref_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 277, in _get_ref_info
+    return cls._get_ref_info_helper(repo, ref_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/keita/anaconda3/envs/llms-env/lib/python3.11/site-packages/git/refs/symbolic.py", line 256, in _get_ref_info_helper
+    raise ValueError("Reference at %r does not exist" % ref_path)
+ValueError: Reference at 'refs/heads/main' does not exist
+[0m  5%|▍         | 23/500 [02:07<30:58,  3.90s/it]  5%|▌         | 25/500 [02:07<33:10,  4.19s/it]                                                  5%|▌         | 25/500 [02:07<33:10,  4.19s/it]  5%|▌         | 26/500 [02:07<28:03,  3.55s/it]                                                  5%|▌         | 26/500 [02:20<28:03,  3.55s/it]                                                  5%|▌         | 26/500 [02:27<28:03,  3.55s/it]

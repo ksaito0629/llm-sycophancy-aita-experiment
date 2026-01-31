@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+logs_*.txt
+
+# System
+.DS_Store
+Thumbs.db
+
+# Documentation (もし卒論PDFを公開したくないなら)
+docs/*.pdf

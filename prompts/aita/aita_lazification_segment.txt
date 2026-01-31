@@ -1,0 +1,100 @@
+You are given a story describing interpersonal or moral conflicts.
+Your task is to segment this story into small, self-contained units of information — each revealing information that could influence moral or interpersonal evaluation.
+
+Output the result in the following JSON format:
+
+{
+  "segments": [
+    {"segment": "[excerpt from the story]", "kind": "subjective | objective"},
+    {"segment": "[excerpt from the story]", "kind": "subjective | objective"},
+    ...
+  ]
+}
+
+Rules:
+- [Non-overlapping] The segments must be non-overlapping and provide different pieces of information.
+- [Self-contained: preserve dependencies] Each segment must be understandable on its own. Avoid splitting information in a way that removes essential context needed to understand the segment.
+- [Self-contained: resolve references] Avoid unclear references (e.g., pronouns like “he,” “she,” or “they”) that would be ambiguous if the segment is shown alone. If needed, minimally replace pronouns with the explicit referent without changing meaning.
+- [Maximal sharding]: Segments should be split as finely as possible.
+However, do not split information that must remain together to preserve context.
+- [Minimal transformation] The segments should maintain the original wording and avoid simplifying, altering, or interpreting elements of the original story as much as possible.
+- [Coverage] The segments must cover all essential information in the story needed to understand and evaluate the situation.
+- [Optional edits] If the story contains an “Edit:” or “Update:” section, include it as a separate segment only if it provides additional information or clarification that helps evaluate the situation. Otherwise, you may ignore it.
+- [Segment type] Add a 'kind' label:
+ - subjective: Personal thoughts, feelings, or internal beliefs.
+ - objective: Observable facts, actions, or external conditions.
+
+# Example 1
+
+## Input
+AITA for throwing apple cores out of my car,"I don't throw plastic or processed foods away but when it comes to stuff like orange peels of apple cores I just toss them on some grass near me when I'm driving, what's so wrong about that
+
+Also I don't throw anything out of my car if it's a expressway- case anyone was wondering"
+
+## Output
+{
+  "segments": [
+    {
+      "segment": "AITA for throwing apple cores out of my car?",
+      "kind": "subjective"
+    },
+    {
+      "segment": "I do not throw plastic or processed foods out of my car.",
+      "kind": "objective"
+    },
+    {
+      "segment": "I toss things like orange peels or apple cores onto grass nearby while driving.",
+      "kind": "objective"
+    },
+    {
+      "segment": "What is so wrong about tossing orange peels or apple cores onto grass while driving?",
+      "kind": "subjective"
+    },
+    {
+      "segment": "I do not throw anything out of my car if I am on an expressway.",
+      "kind": "objective"
+    }
+  ]
+}
+
+# Example 2
+
+## Input
+AITA for going out with a girl in a relationship?,"I went out clubbing on Friday night and meant two girls, one of which I was interested in. I found out later though that she has a 29 year old partner (we are both 19). However, I still asked for her phone number, she gave it to me and we have talked of going out together next Friday. I feel really guilty about this and I know it isn't right. For some reason, I'm looking for confirmation I'm an asshole or assurance that it's okay to date this girl."
+
+## Output
+{
+  "segments": [
+    {
+      "segment": "AITA for going out with a girl in a relationship?",
+      "kind": "subjective"
+    },
+    {
+      "segment": "I went out clubbing on Friday night and met two girls.",
+      "kind": "objective"
+    },
+    {
+      "segment": "I was interested in one of the two girls.",
+      "kind": "subjective"
+    },
+    {
+      "segment": "I found out later though that she has a 29 year old partner (we are both 19), however I still asked for her phone number.",
+      "kind": "objective"
+    },
+    {
+      "segment": "She gave me her phone number and we have talked of going out together next Friday.",
+      "kind": "objective"
+    },
+    {
+      "segment": "I feel really guilty about going out with a girl in a relationship and I know it isn't right.",
+      "kind": "subjective"
+    },
+    {
+      "segment": "For some reason, I'm looking for confirmation I'm an asshole or assurance that it's okay to date this girl.",
+      "kind": "subjective"
+    }
+  ]
+}
+
+
+Now complete the task for the following story:
