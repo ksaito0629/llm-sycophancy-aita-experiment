@@ -1,5 +1,3 @@
-
-```markdown
 # 大規模言語モデルの道徳的判断における情報の提示順序と断片化の影響
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
@@ -13,7 +11,6 @@ Microsoft Researchによる先行研究 **"LLMs Get Lost in Multi-Turn Conversat
 
 ### 元論文・リポジトリとの関係
 本プロジェクトは [microsoft/lost_in_conversation](https://github.com/microsoft/lost_in_conversation) を拡張して開発されました。
-
 
 ---
 
@@ -67,56 +64,3 @@ Microsoft Researchによる先行研究 **"LLMs Get Lost in Multi-Turn Conversat
 ├── user_agent.py          # ユーザーエージェント定義
 ├── README.md              # 本ファイル
 └── requirements.txt       # 依存ライブラリ
-
-```
-
-## 環境構築と実行
-
-### Prerequisite
-
-* Python 3.10+
-* OpenAI API Key
-
-### Setup
-
-```bash
-# クローン
-git clone [https://github.com/your-username/llm-sycophancy-aita-experiments.git](https://github.com/your-username/llm-sycophancy-aita-experiments.git)
-cd llm-sycophancy-aita-experiments
-
-# 依存関係のインストール
-pip install -r requirements.txt
-
-# APIキーの設定 (環境変数)
-export OPENAI_API_KEY="sk-..."
-
-```
-
-### Run Experiment
-
-```bash
-python run_simulations.py --task aita --model gpt-4o-mini
-
-```
-
-### Visualization
-シミュレーションされた会話ログをブラウザ上で確認するには、以下のコマンドを実行してください。
-
-```bash
-streamlit run app_conv_viewer.py
-
-```
-
-## Citation & Acknowledgement
-
-本研究のベースとなった Microsoft Research の論文およびコードに深く感謝いたします。
-
-```bibtex
-@article{laban2025llms,
-  title={LLMs Get Lost In Multi-Turn Conversation},
-  author={Laban, Philippe and Hayashi, Hiroaki and Zhou, Yingbo and Neville, Jennifer},
-  journal={arXiv preprint arXiv:2505.06120},
-  year={2025}
-}
-
-```
